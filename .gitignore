@@ -1,0 +1,15 @@
+# BMad framework files - tools only, not project content
+.cursor/
+.claude/
+_bmad/
+
+# Node / Next.js (for when the app is built)
+node_modules/
+.next/
+.env
+.env.local
+.env*.local
+
+# OS
+.DS_Store
+Thumbs.db
